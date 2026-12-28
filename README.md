@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/Gemini_Generated_Image_7eedfb19d34ef88d.jpeg" alt="Banner Sobre Mim" width="100%" />
+  <img src="./assets/Gemini_Generated_Image_7131941564c62f5a.jpeg" alt="Banner Sobre Mim" width="100%" />
 </div>
 
 ### Olá, eu sou o Pedro 👋
@@ -13,7 +13,7 @@ Sou desenvolvedor **Back-End** focado em **automação de processos e APIs RESTf
 ---
 
 <div align="center">
-  <img src="./assets/Gemini_Generated_Image_7eedfb19d34ef88d%20%281%29.jpeg" alt="Banner Tecnologias" width="100%" />
+  <img src="./assets/Gemini_Generated_Image_9cda0e24b71ef2a9.jpeg" alt="Banner Tecnologias" width="100%" />
 </div>
 
 ### Stack Principal
