@@ -1,7 +1,6 @@
 <div align="center">
-  <img src="assets/sobre-mim.jpg" alt="Banner Sobre Mim" width="100%" />
+  <img src="./assets/Gemini_Generated_Image_7eedfb19d34ef88d.jpeg" alt="Banner Sobre Mim" width="100%" />
 </div>
-
 ### Olá, eu sou o Pedro 👋
 
 Sou desenvolvedor **Back-End** focado em **automação de processos e APIs RESTful**, formado em **Análise e Desenvolvimento de Sistemas**. Atualmente atuo no **2º Tabelião de Notas de São Paulo (Cartório Paulista)**, onde uno suporte técnico e desenvolvimento para otimizar rotinas internas, eliminar trabalho manual e manter a infraestrutura funcionando.
@@ -13,7 +12,7 @@ Sou desenvolvedor **Back-End** focado em **automação de processos e APIs RESTf
 ---
 
 <div align="center">
-  <img src="assets/tecnologias.jpg" alt="Banner Tecnologias" width="100%" />
+  <img src="./assets/Gemini_Generated_Image_7eedfb19d34ef88d%20%281%29.jpeg" alt="Banner Tecnologias" width="100%" />
 </div>
 
 ### Stack Principal
