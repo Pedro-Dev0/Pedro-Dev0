@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="C:/Users/suporte/Downloads/assets/sobre-mim.jpg" alt="Banner Sobre Mim" width="100%" />
+  <img src="assets/sobre-mim.jpg" alt="Banner Sobre Mim" width="100%" />
 </div>
 
 ### Olá, eu sou o Pedro 👋
@@ -13,7 +13,7 @@ Sou desenvolvedor **Back-End** focado em **automação de processos e APIs RESTf
 ---
 
 <div align="center">
-  <img src="./assets/tecnologias.jpg" alt="Banner Tecnologias" width="100%" />
+  <img src="assets/tecnologias.jpg" alt="Banner Tecnologias" width="100%" />
 </div>
 
 ### Stack Principal
